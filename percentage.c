@@ -9,6 +9,5 @@ int main(){
     float percentage = (((n1+n2+n3+n4)/4)/40)*100;
     printf("%f", percentage);
 
-
     return 0;
 }
