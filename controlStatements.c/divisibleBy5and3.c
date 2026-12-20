@@ -8,5 +8,5 @@ int main(){
     else{
         printf("The number is not divisible by both 5 and 3.");
     }
-    return
+    return 0;
 }
